@@ -1,6 +1,6 @@
 
 <h1 align="center">Chào 👋, tôi là Nguyễn Duy Mạnh</h1>
-<h3 align="center">Một nhà phát triển frontend đầy nhiệt huyết đến từ Việt Nam</h3>
+<h3 align="center">Đến từ Việt Nam</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=leocatt10&label=Profile%20views&color=0e75b6&style=flat" alt="leocatt10" /> </p>
 
