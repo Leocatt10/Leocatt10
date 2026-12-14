@@ -5,7 +5,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/nguy%E1%BB%85n-duy-m%E1%BA%A1nh-144b171ba" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nguyễn duy mạnh" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/nguyen-duy-manh-hus" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nguyễn duy mạnh" height="30" width="40" /></a>
 
 </p>
 
